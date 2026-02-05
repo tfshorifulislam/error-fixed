@@ -32,7 +32,7 @@ header{
 
 }
 
-.search p{
+.search input{
     border: 1px solid transparent;
     background-color: #333942;
     border-radius: 45px;
@@ -59,3 +59,76 @@ header{
     height: 56px;
     border-radius: 100%;
 }
+
+main{
+    max-width: 1720px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0 auto;
+}
+
+aside{
+    background-color: #252936;
+    border-radius: 12px;
+    padding: 57px 190px 30px 30px;
+    margin-top: 30px;
+    width: 412px;
+    /* height: 756px; */
+}
+aside p{
+    font-size: 16px;
+    color: white;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+.menu{
+    margin-bottom: 25px;
+    background-color: #252C37;
+    border-radius: 8px;
+    max-width: 184px;
+    padding: 8px 0 8px 10px;  
+    cursor: pointer;
+}
+
+.home {
+    background-color: white;
+}
+
+.home .p{
+    color: #252936;
+}
+
+.setting{
+    margin-top: 228px;
+
+}
+
+.info p {
+    color: white;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+#post-area{
+    background-color: #252936;
+    border-radius: 12px;
+    height: 1200px;
+    width: 848px;
+    margin-top: 30px;
+}
+
+
+.ad-bar{
+    background-color: #252936;
+    border-radius: 12px;
+    height: 786px;
+    width: 412px;
+    margin-top: 30px;
+}
+
+
+
+
